@@ -1,0 +1,31 @@
+label,text
+phishing,Your account will be suspended today unless you verify your password at https://security-update.example.com
+safe,The meeting agenda for tomorrow is attached and the team notes are included.
+phishing,URGENT: Confirm your banking details now or your payment will be delayed.
+safe,Thank you for your purchase. Your receipt and order summary are attached.
+phishing,Click http://bit.ly/secure-login to unlock your mailbox immediately.
+safe,Please review the draft report and share comments by Friday.
+phishing,We detected suspicious activity. Login now to secure your account.
+safe,The office will be closed on Monday for the holiday.
+phishing,Limited time offer! Claim your gift card by verifying your credentials.
+safe,Here are the slides from the presentation and the project timeline.
+phishing,Your invoice is overdue. Pay immediately at http://invoice-check.example.net
+safe,Lunch is at 1 PM in the cafeteria after the client meeting.
+phishing,Action required: update your password to avoid account lockout.
+safe,The software update was successfully installed on your laptop.
+phishing,We need your account number and password to complete verification.
+safe,Please find the weekly newsletter and community events below.
+phishing,Your package delivery failed. Confirm your address at https://delivery-confirm.example.com
+safe,The training session starts at 9 AM and will be recorded for everyone.
+phishing,You have won a reward. Respond immediately to claim your prize.
+safe,Can you review the contract and send your feedback by end of day?
+phishing,SECURITY ALERT: Verify your identity now to restore access.
+safe,The photos from the company picnic are uploaded in the shared folder.
+phishing,Payment failed. Update your billing information to continue service.
+safe,The quarterly results look strong and the forecast is stable.
+phishing,Your email storage is full. Log in now and increase your quota.
+safe,The director approved the budget request for the next sprint.
+phishing,Immediate action required. Visit http://192.168.1.99/login to secure your account.
+safe,The reminder for the staff survey will be sent later this week.
+phishing,We noticed unusual activity. Reply with your credentials to confirm ownership.
+safe,Please see the attached itinerary for the business trip next month.
